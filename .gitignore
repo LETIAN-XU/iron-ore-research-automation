@@ -1,0 +1,7 @@
+*
+!/example.json
+!/README.md
+!/contracts.py
+!/daily.py
+!/news.py
+!/.gitignore
